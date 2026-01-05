@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox</title>
+    <style>
+        .container div{
+            border: 2px solid black;
+            height: 50px;  
+            width: 200px;
+            font-size: 3rem;
+        }
+        .container{
+            display: flex;
+        }
+        .box{
+            font-size: 3em;
+            height: 100px;
+            width: 200px;
+            border: 2px solid red;
+        }
+        .box-container{
+            display: flex;
+            gap: 30px;
+        }
+        .user{
+            font-size: 3em;
+            height: 100px;
+            width: 200px;
+            border: 2px solid rgb(4, 24, 12);
+            background-color: aqua;
+        }
+        .user-container{
+            display: flex;
+            justify-content: center;
+        }
+        .card-container{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+    </style>
+    <link rel="stylesheet" href="styles/nav.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="blogs.html">Blogs</a></li>
+                <li><a href="center.html">Center</a></li>                 <li><a href="flex.html">Flex</a></li>
+                <li><a href="table.html">Table</a></li>
+                <li><a href="form.html">Form</a></li>
+                <li><a href="autoCenter.html">Home</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="container">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+    </div>
+
+    <div class="box-container">
+    <div class="box">1</div>
+    <div class="box">2</div>
+    <div class="box">3</div>
+    <div class="box">4</div>
+    <div class="box">5</div>
+    <div class="box">6</div>
+    </div>
+    <div class="user-container">
+        <div class="user">1</div>
+        <div class="user">2</div>
+        <div class="user">3</div>
+    </div>
+    <div class="card-container">
+        <div class="user">1</div>
+        <div class="user">2</div>
+        <div class="user">3</div>
+        <div class="user">4</div>
+        <div class="user">5</div>
+        <div class="user">6</div>
+        <div class="user">7</div>
+        <div class="user">8</div>
+        <div class="user">9</div>
+        <div class="user">10</div>
+        <div class="user">11</div>
+        <div class="user">12</div>
+        <div class="user">13</div>
+        <div class="user">14</div>
+    </div>
+</body>
+</html>

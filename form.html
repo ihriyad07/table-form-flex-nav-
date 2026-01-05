@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exploring form</title>
+    <style>
+        form .basicinfo label{
+            display: block;
+        }
+    </style>
+    <link rel="stylesheet" href="styles/nav.css">
+  </head>
+  <body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="blogs.html">Blogs</a></li>
+                <li><a href="center.html">Center</a></li>                 <li><a href="flex.html">Flex</a></li>
+                <li><a href="table.html">Table</a></li>
+                <li><a href="form.html">Form</a></li>
+                <li><a href="autoCenter.html">Home</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+      <section>
+        <h2>Utsho's mother pitha ghor</h2>
+        <form>
+          <fieldset class="basicinfo">
+            <legend>Your info</legend>
+            <label for="name">Your name</label>
+            <input type="text" name="" id="name" />
+
+            <label for="email">Your email</label>
+            <input type="email" name="" id="email" />
+
+            
+          </fieldset>
+
+          <fieldset>
+            <legend>Pitha info</legend>
+
+            <input type="radio" name="pitha" id="Vapa Pitha" />
+            <label for="Vapa Pitha">Vapa pitha</label>
+
+            <input type="radio" name="pitha" id="Rosmalai" />
+            <label for="Rosmalai"> Rosmalai</label>
+
+            <input type="radio" name="pitha" id="Khir" />
+            <label for="Khir"> Khir</label>
+          </fieldset>
+
+          <fieldset>
+            <legend>vorta selection</legend>
+
+            <input type="checkbox" name="vorta" id="alu" />
+            <label for="alu">Alu vorta</label>
+
+            <input type="checkbox" name="vorta" id="dim" />
+            <label for="dim">dim vorta</label>
+
+            <input type="checkbox" name="vorta" id="fish" />
+            <label for="alu">fish vorta</label>
+          </fieldset>
+          <fieldset>
+            <legend>Extra</legend>
+            <textarea cols="40" rows="4" name="" id=""></textarea>
+          </fieldset>
+          <input type="submit" value="submit" />
+          <input type="reset" value="Clear" />
+        </form>
+      </section>
+    </main>
+    <footer></footer>
+  </body>
+</html>
